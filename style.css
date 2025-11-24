@@ -1,0 +1,91 @@
+:root{
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --text: #1b1b1f;
+  --muted: #6d6d75;
+  --accent: #7c5cff;
+  --glass: rgba(255,255,255,0.6);
+  --shadow: 0 6px 18px rgba(16,24,40,0.08);
+}
+
+[data-theme="dark"]{
+  --bg: #0b1020;
+  --card: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  --text: #e8eefc;
+  --muted: #9aa3bf;
+  --accent: #7c5cff;
+  --glass: rgba(255,255,255,0.04);
+  --shadow: 0 6px 24px rgba(0,0,0,0.5);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue';
+  background:var(--bg);color:var(--text);
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+
+.app{max-width:1200px;margin:32px auto;padding:18px}
+.app-header{display:flex;gap:18px;align-items:start;justify-content:space-between}
+.brand h1{margin:0;font-size:22px;letter-spacing:0.2px}
+.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}
+
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.control{display:flex;flex-direction:column}
+.control label{font-size:12px;color:var(--muted);margin-bottom:6px}
+.control select,.control input{padding:8px 10px;border-radius:8px;border:1px solid rgba(16,24,40,0.06);background:var(--card);min-width:160px}
+.control .sr-only{position:absolute;left:-9999px}
+.control.search input{min-width:220px}
+
+.control.toggles{display:flex;gap:8px;align-items:center}
+.btn{background:var(--card);border-radius:8px;padding:8px 10px;border:1px solid rgba(16,24,40,0.06);cursor:pointer;transition:transform .14s ease,background .14s}
+.btn:active{transform:scale(.98)}
+
+.calendar{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
+.month{
+  background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+  border-radius:12px;padding:12px;border:1px solid rgba(16,24,40,0.04);box-shadow:var(--shadow);min-height:160px;transition:transform .22s ease,box-shadow .22s
+}
+
+.month:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.06)}
+.month h3{margin:0;padding:0;font-size:15px}
+.month .count{font-size:12px;color:var(--muted);margin-top:2px}
+
+.cards{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.card{width:84px;height:84px;border-radius:8px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:8px;overflow:hidden;position:relative;border:1px solid rgba(16,24,40,0.05);cursor:pointer;transition:transform .16s;}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.7);}
+.card .name{position:relative;color:white;font-size:11px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,0.5);z-index:2;text-align:center}
+.card:hover{transform:translateY(-6px)}
+
+.tooltip{position:absolute;background:rgba(0,0,0,0.8);color:#fff;padding:6px 8px;border-radius:6px;font-size:12px;white-space:nowrap;transform-origin:center bottom;opacity:0;pointer-events:none;transition:opacity .12s,transform .14s}
+.card:hover .tooltip{opacity:1;transform:translateY(-8px)}
+
+.detail-panel{position:fixed;right:-420px;top:0;bottom:0;width:420px;background:var(--bg);box-shadow: -30px 0 60px rgba(0,0,0,0.15);transition:right .28s cubic-bezier(.2,.9,.2,1);padding:18px;z-index:120;display:flex;flex-direction:column}
+.detail-panel.open{right:0}
+.close{align-self:flex-end;background:transparent;border:0;color:var(--muted);font-size:18px;cursor:pointer}
+.detail-image{height:200px;background-size:cover;border-radius:8px;margin-bottom:12px;box-shadow:inset 0 0 120px rgba(0,0,0,0.18)}
+.detail-content{overflow:auto}
+.detail-content h2{margin:0 0 6px}
+.muted{color:var(--muted);font-size:13px}
+.tags{margin:8px 0;display:flex;gap:6px;flex-wrap:wrap}
+.tag{background:var(--glass);padding:6px 8px;border-radius:999px;font-size:12px;color:var(--muted);}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,0.3);z-index:115;transition:opacity .18s;opacity:0}
+.overlay.show{opacity:1}
+.overlay.hidden{display:none}
+
+.app-footer{margin-top:18px;color:var(--muted);font-size:12px}
+
+/* Responsive layout */
+@media (max-width:1000px){.calendar{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+  .app{margin:14px;padding:8px}
+  .calendar{grid-template-columns:1fr;gap:12px}
+  .control select,.control input{min-width:120px}
+  .detail-panel{width:100%;right:-100%;}
+  .detail-panel.open{right:0}
+  .cards{gap:10px}
+}
+
+/* Accessible tiny helper */
+.sr-only{position:absolute;left:-9999px}
