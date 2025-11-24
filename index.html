@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Festivals Calendar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="app-header">
+      <div class="brand" data-i18n="appTitle">World Festivals Calendar</div>
+      <div class="header-controls">
+        <label class="toggle switch" title="Theme" aria-label="Theme">
+          <input type="checkbox" id="themeToggle" />
+          <span class="slider"></span>
+          <span class="toggle-label" data-i18n="themeLabel">Light/Dark</span>
+        </label>
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" data-lang="en" class="lang-btn active">EN</button>
+          <button type="button" data-lang="zh" class="lang-btn">中文</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="filters" aria-label="Filters">
+      <div class="filter-group">
+        <label for="searchInput" data-i18n="searchLabel">Search</label>
+        <input type="search" id="searchInput" placeholder="Search festivals" data-i18n-placeholder="searchPlaceholder" />
+      </div>
+      <div class="filter-group">
+        <label for="countryFilter" data-i18n="countryLabel">Country</label>
+        <select id="countryFilter">
+          <option value="" data-i18n="countryAll">All countries</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="monthFilter" data-i18n="monthLabel">Month</label>
+        <select id="monthFilter">
+          <option value="" data-i18n="monthAll">All months</option>
+        </select>
+      </div>
+    </section>
+
+    <main id="calendar" class="calendar" aria-live="polite"></main>
+
+    <aside id="detailPanel" class="detail-panel" aria-hidden="true" role="dialog" aria-modal="true">
+      <button id="detailClose" class="detail-close" aria-label="Close">×</button>
+      <div class="detail-content">
+        <div class="detail-image-wrapper">
+          <img id="detailImage" alt="" />
+        </div>
+        <div class="detail-text">
+          <h2 id="detailName"></h2>
+          <div id="detailCountry" class="detail-country"></div>
+          <p id="detailDescription"></p>
+        </div>
+      </div>
+      <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+    </aside>
+
+    <div id="backdrop" class="backdrop" tabindex="-1"></div>
+  </div>
+
+  <template id="festival-card-template">
+    <article class="festival-card" tabindex="0">
+      <div class="card-image">
+        <img src="" alt="" loading="lazy" />
+      </div>
+      <div class="card-info">
+        <span class="card-name"></span>
+      </div>
+      <div class="card-tooltip" role="tooltip"></div>
+    </article>
+  </template>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

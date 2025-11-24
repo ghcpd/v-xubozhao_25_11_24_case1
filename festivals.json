@@ -1,0 +1,314 @@
+[
+  {
+    "id": "harbin-ice",
+    "name": { "en": "Harbin Ice and Snow Festival", "zh": "哈尔滨冰雪节" },
+    "month": 1,
+    "country": "China",
+    "countryCode": "CN",
+    "description": {
+      "en": "Spectacular ice sculptures and winter activities in Harbin.",
+      "zh": "哈尔滨举办的壮观冰雕与冬季活动。"
+    },
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["ice", "snow", "sculpture", "winter"]
+  },
+  {
+    "id": "up-helly-aa",
+    "name": { "en": "Up Helly Aa", "zh": "火节" },
+    "month": 1,
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "description": {
+      "en": "Viking fire festival in Shetland with torchlit processions.",
+      "zh": "设得兰群岛的维京火节，火炬游行壮观。"
+    },
+    "image": "https://images.unsplash.com/photo-1496449903678-68ddcb189a24?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["fire", "viking", "torch", "parade"]
+  },
+  {
+    "id": "carnival-rio",
+    "name": { "en": "Rio Carnival", "zh": "里约狂欢节" },
+    "month": 2,
+    "country": "Brazil",
+    "countryCode": "BR",
+    "description": {
+      "en": "World-famous samba parades and street parties in Rio de Janeiro.",
+      "zh": "里约热内卢著名的桑巴游行和街头派对。"
+    },
+    "image": "https://images.unsplash.com/photo-1503416997304-7f8bf166c121?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["samba", "parade", "dance", "music"]
+  },
+  {
+    "id": "lantern-festival",
+    "name": { "en": "Lantern Festival", "zh": "元宵节" },
+    "month": 2,
+    "country": "China",
+    "countryCode": "CN",
+    "description": {
+      "en": "Celebrates the first full moon of the lunar year with lantern displays.",
+      "zh": "以花灯展示庆祝农历新年第一个满月。"
+    },
+    "image": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["lantern", "lunar", "festival"]
+  },
+  {
+    "id": "holi-india",
+    "name": { "en": "Holi", "zh": "洒红节" },
+    "month": 3,
+    "country": "India",
+    "countryCode": "IN",
+    "description": {
+      "en": "Festival of colors celebrating the arrival of spring.",
+      "zh": "庆祝春天到来的彩色节日。"
+    },
+    "image": "https://images.unsplash.com/photo-1524492514791-4fca83652e59?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["color", "spring", "festival"]
+  },
+  {
+    "id": "st-patricks",
+    "name": { "en": "St. Patrick's Day", "zh": "圣帕特里克节" },
+    "month": 3,
+    "country": "Ireland",
+    "countryCode": "IE",
+    "description": {
+      "en": "Irish cultural celebrations with parades and green attire.",
+      "zh": "爱尔兰文化庆典，游行与绿色服饰。"
+    },
+    "image": "https://images.unsplash.com/photo-1521220546620-65c0f2a1ca94?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["parade", "green", "irish"]
+  },
+  {
+    "id": "hanami",
+    "name": { "en": "Cherry Blossom Festival", "zh": "樱花祭" },
+    "month": 4,
+    "country": "Japan",
+    "countryCode": "JP",
+    "description": {
+      "en": "Hanami picnics under blooming cherry trees across Japan.",
+      "zh": "日本各地樱花树下的赏花野餐。"
+    },
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["sakura", "spring", "hanami"]
+  },
+  {
+    "id": "songkran",
+    "name": { "en": "Songkran", "zh": "宋干节" },
+    "month": 4,
+    "country": "Thailand",
+    "countryCode": "TH",
+    "description": {
+      "en": "Thai New Year celebrated with nationwide water fights.",
+      "zh": "泰国新年，举国泼水庆祝。"
+    },
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["water", "new year", "thai"]
+  },
+  {
+    "id": "cinco-de-mayo",
+    "name": { "en": "Cinco de Mayo", "zh": "五月节" },
+    "month": 5,
+    "country": "Mexico",
+    "countryCode": "MX",
+    "description": {
+      "en": "Commemorates the Battle of Puebla with music and dance.",
+      "zh": "纪念普埃布拉战役的音乐与舞蹈庆典。"
+    },
+    "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["mexico", "music", "dance"]
+  },
+  {
+    "id": "vesak",
+    "name": { "en": "Vesak", "zh": "卫塞节" },
+    "month": 5,
+    "country": "Sri Lanka",
+    "countryCode": "LK",
+    "description": {
+      "en": "Buddhist festival marking the birth, enlightenment, and death of Buddha.",
+      "zh": "佛教节日，纪念佛陀的诞生、觉悟与涅槃。"
+    },
+    "image": "https://images.unsplash.com/photo-1521540216272-a50305cd4421?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["buddha", "buddhism", "lights"]
+  },
+  {
+    "id": "dragon-boat",
+    "name": { "en": "Dragon Boat Festival", "zh": "端午节" },
+    "month": 6,
+    "country": "China",
+    "countryCode": "CN",
+    "description": {
+      "en": "Dragon boat races and zongzi to honor poet Qu Yuan.",
+      "zh": "赛龙舟、吃粽子纪念屈原。"
+    },
+    "image": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["dragon", "boat", "race", "zongzi"]
+  },
+  {
+    "id": "midsummer",
+    "name": { "en": "Midsummer", "zh": "仲夏节" },
+    "month": 6,
+    "country": "Sweden",
+    "countryCode": "SE",
+    "description": {
+      "en": "Maypole dancing and outdoor feasts celebrating the solstice.",
+      "zh": "竖五月柱、户外盛宴庆祝夏至。"
+    },
+    "image": "https://images.unsplash.com/photo-1498579809087-ef1e558fd1da?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["maypole", "solstice", "sweden"]
+  },
+  {
+    "id": "hanabi",
+    "name": { "en": "Hanabi Fireworks", "zh": "花火大会" },
+    "month": 7,
+    "country": "Japan",
+    "countryCode": "JP",
+    "description": {
+      "en": "Summer fireworks festivals lighting up Japanese skies.",
+      "zh": "夏日烟火点亮日本夜空。"
+    },
+    "image": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["fireworks", "summer", "japan"]
+  },
+  {
+    "id": "calgary-stampede",
+    "name": { "en": "Calgary Stampede", "zh": "卡尔加里牛仔节" },
+    "month": 7,
+    "country": "Canada",
+    "countryCode": "CA",
+    "description": {
+      "en": "Rodeo and exhibition known as the Greatest Outdoor Show on Earth.",
+      "zh": "被称为地球上最伟大的户外演出，包含牛仔竞技。"
+    },
+    "image": "https://images.unsplash.com/photo-1599597435070-7b58ac3fdca1?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["rodeo", "cowboy", "canada"]
+  },
+  {
+    "id": "la-tomatina",
+    "name": { "en": "La Tomatina", "zh": "番茄大战" },
+    "month": 8,
+    "country": "Spain",
+    "countryCode": "ES",
+    "description": {
+      "en": "Massive tomato fight in Buñol, Spain.",
+      "zh": "西班牙布尼奥尔的盛大番茄大战。"
+    },
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["tomato", "spain", "food fight"]
+  },
+  {
+    "id": "notting-hill",
+    "name": { "en": "Notting Hill Carnival", "zh": "诺丁山狂欢节" },
+    "month": 8,
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "description": {
+      "en": "Caribbean culture parade through London streets.",
+      "zh": "伦敦街头的加勒比文化游行。"
+    },
+    "image": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["carnival", "london", "caribbean"]
+  },
+  {
+    "id": "oktoberfest",
+    "name": { "en": "Oktoberfest", "zh": "啤酒节" },
+    "month": 9,
+    "country": "Germany",
+    "countryCode": "DE",
+    "description": {
+      "en": "Munich beer festival with traditional Bavarian music and food.",
+      "zh": "慕尼黑啤酒节，传统巴伐利亚音乐与美食。"
+    },
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["beer", "bavaria", "music"]
+  },
+  {
+    "id": "mid-autumn",
+    "name": { "en": "Mid-Autumn Festival", "zh": "中秋节" },
+    "month": 9,
+    "country": "China",
+    "countryCode": "CN",
+    "description": {
+      "en": "Mooncakes and lanterns celebrate the harvest moon.",
+      "zh": "月饼与灯笼庆祝丰收之月。"
+    },
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["mooncake", "lantern", "moon"]
+  },
+  {
+    "id": "diwali",
+    "name": { "en": "Diwali", "zh": "排灯节" },
+    "month": 10,
+    "country": "India",
+    "countryCode": "IN",
+    "description": {
+      "en": "Festival of lights symbolizing the victory of light over darkness.",
+      "zh": "象征光明战胜黑暗的灯节。"
+    },
+    "image": "https://images.unsplash.com/photo-1470063817932-0a96f7b9e1c5?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["lights", "india", "festival"]
+  },
+  {
+    "id": "halloween",
+    "name": { "en": "Halloween", "zh": "万圣夜" },
+    "month": 10,
+    "country": "United States",
+    "countryCode": "US",
+    "description": {
+      "en": "Costumes, trick-or-treating, and spooky decorations.",
+      "zh": "服装、不给糖就捣蛋与恐怖装饰。"
+    },
+    "image": "https://images.unsplash.com/photo-1501621965065-c6e1cf6b53e2?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["costume", "pumpkin", "spooky"]
+  },
+  {
+    "id": "day-of-dead",
+    "name": { "en": "Day of the Dead", "zh": "亡灵节" },
+    "month": 11,
+    "country": "Mexico",
+    "countryCode": "MX",
+    "description": {
+      "en": "Colorful altars and parades honoring deceased loved ones.",
+      "zh": "彩色祭坛与游行纪念逝者。"
+    },
+    "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["altars", "parade", "sugar skull"]
+  },
+  {
+    "id": "thanksgiving",
+    "name": { "en": "Thanksgiving", "zh": "感恩节" },
+    "month": 11,
+    "country": "United States",
+    "countryCode": "US",
+    "description": {
+      "en": "Family gatherings and feasts featuring turkey.",
+      "zh": "家庭聚餐与火鸡盛宴。"
+    },
+    "image": "https://images.unsplash.com/photo-1503467913725-8484b65b0715?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["turkey", "family", "feast"]
+  },
+  {
+    "id": "christmas-markets",
+    "name": { "en": "Christmas Markets", "zh": "圣诞市集" },
+    "month": 12,
+    "country": "Germany",
+    "countryCode": "DE",
+    "description": {
+      "en": "Festive stalls selling crafts, food, and mulled wine.",
+      "zh": "节日摊位售卖手工艺品、食物和热红酒。"
+    },
+    "image": "https://images.unsplash.com/photo-1513642710505-d9a4d114d3f7?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["christmas", "market", "winter"]
+  },
+  {
+    "id": "sydney-new-year",
+    "name": { "en": "Sydney New Year Fireworks", "zh": "悉尼跨年烟火" },
+    "month": 12,
+    "country": "Australia",
+    "countryCode": "AU",
+    "description": {
+      "en": "Spectacular New Year fireworks over Sydney Harbour.",
+      "zh": "悉尼海港上空壮观的跨年烟火。"
+    },
+    "image": "https://images.unsplash.com/photo-1422205757846-2340f15daf4d?auto=format&fit=crop&w=800&q=80",
+    "keywords": ["fireworks", "new year", "australia"]
+  }
+]
