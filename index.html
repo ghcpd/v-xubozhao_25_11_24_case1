@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Festival Calendar</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-theme="light">
+    <div class="app">
+      <header class="app__header">
+        <div class="header__text">
+          <p class="eyebrow" data-i18n="tagline">Explore traditions by month</p>
+          <h1 data-i18n="title">World Festival Calendar</h1>
+        </div>
+        <div class="header__toggles">
+          <button id="langToggle" class="pill-button" aria-pressed="false">
+            中文
+          </button>
+          <label class="theme-toggle" aria-label="Theme mode">
+            <input type="checkbox" id="themeToggle" />
+            <span></span>
+          </label>
+        </div>
+      </header>
+
+      <section class="controls">
+        <div class="control">
+          <label for="searchInput" data-i18n="searchLabel">Search</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search festivals"
+            data-i18n-placeholder="searchPlaceholder"
+          />
+        </div>
+        <div class="control">
+          <label for="countryFilter" data-i18n="countryLabel">Country</label>
+          <select id="countryFilter">
+            <option value="all" data-i18n="allCountries">All Countries</option>
+          </select>
+        </div>
+        <div class="control">
+          <label for="monthFilter" data-i18n="monthLabel">Month</label>
+          <select id="monthFilter">
+            <option value="all" data-i18n="allMonths">All Months</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="calendar" id="calendar"></section>
+    </div>
+
+    <div class="detail-panel" id="detailPanel" aria-hidden="true">
+      <div class="detail-panel__content">
+        <button class="detail-panel__close" id="closePanel" aria-label="close">
+          ×
+        </button>
+        <div class="detail-panel__image">
+          <img id="detailImage" alt="" />
+        </div>
+        <div class="detail-panel__body">
+          <p class="detail-panel__country" id="detailCountry"></p>
+          <h2 id="detailName"></h2>
+          <h3 id="detailNameCn"></h3>
+          <p id="detailDescription"></p>
+        </div>
+        <div class="confetti" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <template id="monthTemplate">
+      <article class="month">
+        <header class="month__header">
+          <h3 class="month__name"></h3>
+          <p class="month__count"></p>
+        </header>
+        <div class="month__grid"></div>
+      </article>
+    </template>
+
+    <template id="festivalCardTemplate">
+      <button class="festival-card">
+        <span class="festival-card__tooltip"></span>
+        <img class="festival-card__image" alt="" loading="lazy" />
+        <span class="festival-card__name"></span>
+      </button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>

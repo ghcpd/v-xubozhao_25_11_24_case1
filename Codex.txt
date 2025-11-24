@@ -1,0 +1,76 @@
+You are a front-end developer working for a travel & culture startup.
+The company wants to build an interactive web calendar that showcases world festivals by month — users can explore festivals visually, filter by country, and switch between languages.
+
+You will receive the dataset: festivals.json.
+
+Requirements
+
+Calendar Display
+Create a month-based view (January → December).
+Each month shows small festival cards (image + festival name).
+Hovering on a card displays a short tooltip with the country.
+
+Festival Detail Panel
+Clicking a card opens a slide-in panel or modal showing:
+Festival name (English + Chinese)
+Country flag or name
+Description
+Image
+Optional: include a small background animation (e.g., confetti or fade).
+
+Filters & Search
+Add:
+A country dropdown filter
+A month selector
+A search bar (by name or keyword)
+Filtering should be instant and client-side (no reload).
+
+Language Toggle
+Add an English / 中文 toggle; all text should update dynamically.
+
+Theme Mode
+Add a light/dark mode switch (with transition animation).
+
+Bonus (Optional)
+Animated transitions when switching months or opening panels.
+Responsive layout (desktop: 4×3, mobile: vertical scroll).
+Save last used language, theme, and filters in localStorage.
+
+💾 Deliverables
+index.html, style.css, script.js (or any framework)
+festivals.json dynamically loaded
+The project should be runnable locally in a browser
+
+
+Overview
+
+Built the single-page shell with hero/header, search + filter controls, 12-month calendar container, detail slide-in panel, and reusable month/card templates so the UI can render dynamically (index.html (line 15)).
+Added a responsive grid layout with tooltip styling, theme variables, light/dark transitions, slide-in/up panel animations, and a confetti background accent plus mobile tweaks for stacked months (style.css (line 1)).
+Implemented the client logic to fetch festivals.json, hydrate filters from localStorage, render month sections, apply instant search/country/month filters, manage English/中文 copy, theme toggles, tooltips, and slide-in detail panel interactions (script.js (line 21)).
+Curated a 12-month festival dataset including bilingual names, descriptions, keywords, countries, and imagery so the calendar has meaningful content to render (festivals.json (line 1)).
+Testing
+
+Not run (browser-only experience). Please serve the folder locally (e.g., npx http-server or python -m http.server) before opening in a browser so fetch('festivals.json') succeeds.
+Next Steps
+
+Run a simple static server and open the page to verify interactions.
+Adjust/add festivals in festivals.json if you need more regional coverage.
+3 files changed
++19
+-2
+
+Undo
+
+View all changes
+index.html
++2
+-2
+
+script.js
++8
+-0
+
+style.css
++9
+-0
+
