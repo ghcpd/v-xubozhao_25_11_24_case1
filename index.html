@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Festivals Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with controls -->
+    <header class="header">
+        <div class="container">
+            <h1 class="header-title" data-en="World Festivals Calendar" data-zh="世界节日日历">World Festivals Calendar</h1>
+            
+            <div class="controls">
+                <!-- Search bar -->
+                <div class="search-container">
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search festivals..." data-placeholder-en="Search festivals..." data-placeholder-zh="搜索节日...">
+                </div>
+
+                <!-- Country filter -->
+                <div class="filter-group">
+                    <select id="countryFilter" class="filter-select">
+                        <option value="all" data-en="All Countries" data-zh="所有国家">All Countries</option>
+                    </select>
+                </div>
+
+                <!-- Month selector -->
+                <div class="filter-group">
+                    <select id="monthFilter" class="filter-select">
+                        <option value="all" data-en="All Months" data-zh="所有月份">All Months</option>
+                        <option value="1" data-en="January" data-zh="一月">January</option>
+                        <option value="2" data-en="February" data-zh="二月">February</option>
+                        <option value="3" data-en="March" data-zh="三月">March</option>
+                        <option value="4" data-en="April" data-zh="四月">April</option>
+                        <option value="5" data-en="May" data-zh="五月">May</option>
+                        <option value="6" data-en="June" data-zh="六月">June</option>
+                        <option value="7" data-en="July" data-zh="七月">July</option>
+                        <option value="8" data-en="August" data-zh="八月">August</option>
+                        <option value="9" data-en="September" data-zh="九月">September</option>
+                        <option value="10" data-en="October" data-zh="十月">October</option>
+                        <option value="11" data-en="November" data-zh="十一月">November</option>
+                        <option value="12" data-en="December" data-zh="十二月">December</option>
+                    </select>
+                </div>
+
+                <!-- Language toggle -->
+                <button id="languageToggle" class="toggle-btn language-btn" aria-label="Toggle Language">
+                    <span class="lang-text">EN</span>
+                </button>
+
+                <!-- Theme toggle -->
+                <button id="themeToggle" class="toggle-btn theme-btn" aria-label="Toggle Theme">
+                    <span class="theme-icon">☀️</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="main-container">
+        <div class="container">
+            <!-- Calendar Grid -->
+            <div id="calendarGrid" class="calendar-grid">
+                <!-- Months will be dynamically generated here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Detail Panel (Slide-in) -->
+    <div id="detailPanel" class="detail-panel">
+        <div class="detail-panel-overlay"></div>
+        <div class="detail-panel-content">
+            <button class="detail-close-btn" id="closeDetailBtn" aria-label="Close">×</button>
+            
+            <div class="detail-image-container">
+                <img id="detailImage" src="" alt="" class="detail-image">
+            </div>
+            
+            <div class="detail-info">
+                <h2 id="detailName" class="detail-name"></h2>
+                <p id="detailCountry" class="detail-country"></p>
+                <p id="detailDescription" class="detail-description"></p>
+            </div>
+
+            <!-- Confetti canvas for animation -->
+            <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
