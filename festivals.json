@@ -1,0 +1,194 @@
+[
+  {
+    "id": "harbin-ice",
+    "month": 1,
+    "country": "China",
+    "flag": "🇨🇳",
+    "name": {
+      "en": "Harbin Ice & Snow Festival",
+      "zh": "哈尔滨冰雪节"
+    },
+    "description": {
+      "en": "Massive illuminated sculptures transform Harbin into a frozen wonderland each winter.",
+      "zh": "巨型灯光冰雕让哈尔滨冬季化身冻结的童话乐园。"
+    },
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+    "keywords": ["ice", "china", "winter"]
+  },
+  {
+    "id": "venice-carnival",
+    "month": 2,
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "name": {
+      "en": "Carnival of Venice",
+      "zh": "威尼斯狂欢节"
+    },
+    "description": {
+      "en": "Masked parades, canal parties, and lavish costumes celebrate Venice's artistic heritage.",
+      "zh": "佩戴面具的游行、运河派对和奢华服饰歌颂威尼斯的艺术遗产。"
+    },
+    "image": "https://images.unsplash.com/photo-1478180543840-618439f39d31",
+    "keywords": ["carnival", "masks", "italy"]
+  },
+  {
+    "id": "holi",
+    "month": 3,
+    "country": "India",
+    "flag": "🇮🇳",
+    "name": {
+      "en": "Holi Festival of Colors",
+      "zh": "胡里节"
+    },
+    "description": {
+      "en": "Crowds greet spring by throwing clouds of colored powder and dancing in the streets.",
+      "zh": "人们抛撒彩粉、载歌载舞迎接春天的到来。"
+    },
+    "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+    "keywords": ["color", "spring", "india"]
+  },
+  {
+    "id": "songkran",
+    "month": 4,
+    "country": "Thailand",
+    "flag": "🇹🇭",
+    "name": {
+      "en": "Songkran Water Festival",
+      "zh": "泰国泼水节"
+    },
+    "description": {
+      "en": "Thailand ushers in the new year with friendly water battles and temple rituals.",
+      "zh": "通过友好的泼水大战和寺庙仪式庆祝泰国的新年。"
+    },
+    "image": "https://images.unsplash.com/photo-1508612761958-e9319d31b5cf",
+    "keywords": ["water", "new year", "thailand"]
+  },
+  {
+    "id": "cinco-de-mayo",
+    "month": 5,
+    "country": "Mexico",
+    "flag": "🇲🇽",
+    "name": {
+      "en": "Cinco de Mayo",
+      "zh": "五月五日节"
+    },
+    "description": {
+      "en": "Colorful parades, mariachi, and food fairs honor Mexico's cultural pride.",
+      "zh": "缤纷游行、玛丽亚奇音乐与美食市集展现墨西哥的文化自豪。"
+    },
+    "image": "https://images.unsplash.com/photo-1457666134378-6b77915bd5f2",
+    "keywords": ["mexico", "parade", "music"]
+  },
+  {
+    "id": "inti-raymi",
+    "month": 6,
+    "country": "Peru",
+    "flag": "🇵🇪",
+    "name": {
+      "en": "Inti Raymi",
+      "zh": "太阳祭"
+    },
+    "description": {
+      "en": "Cusco recreates the Incan sun ceremony with royal processions and mountain rituals.",
+      "zh": "库斯科以皇室游行和山顶祭典再现印加的太阳祭。"
+    },
+    "image": "https://images.unsplash.com/photo-1502810190503-8303352d0fef",
+    "keywords": ["peru", "inca", "sun"]
+  },
+  {
+    "id": "gion-matsuri",
+    "month": 7,
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "name": {
+      "en": "Gion Matsuri",
+      "zh": "祇园祭"
+    },
+    "description": {
+      "en": "Kyoto's iconic floats roll through lantern-lit streets with traditional music.",
+      "zh": "京都华丽的山鉾在灯火通明的街道行进，配上传统乐声。"
+    },
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+    "keywords": ["japan", "float", "summer"]
+  },
+  {
+    "id": "notting-hill",
+    "month": 8,
+    "country": "United Kingdom",
+    "flag": "🇬🇧",
+    "name": {
+      "en": "Notting Hill Carnival",
+      "zh": "诺丁山狂欢节"
+    },
+    "description": {
+      "en": "London celebrates Caribbean heritage with steel bands, dance, and dazzling costumes.",
+      "zh": "伦敦以钢鼓、舞蹈和华丽服饰致敬加勒比文化。"
+    },
+    "image": "https://images.unsplash.com/photo-1504199367642-65109505c6fe",
+    "keywords": ["london", "caribbean", "music"]
+  },
+  {
+    "id": "mid-autumn",
+    "month": 9,
+    "country": "China",
+    "flag": "🇨🇳",
+    "name": {
+      "en": "Mid-Autumn Festival",
+      "zh": "中秋节"
+    },
+    "description": {
+      "en": "Families reunite to admire the harvest moon, light lanterns, and share mooncakes.",
+      "zh": "家人团聚赏月、点灯笼并分享月饼庆祝丰收。"
+    },
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+    "keywords": ["moon", "lantern", "family"]
+  },
+  {
+    "id": "oktoberfest",
+    "month": 10,
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "name": {
+      "en": "Oktoberfest",
+      "zh": "慕尼黑啤酒节"
+    },
+    "description": {
+      "en": "Munich hosts the world's largest beer festival with tents, brass bands, and Bavarian food.",
+      "zh": "慕尼黑以啤酒帐篷、铜管乐与巴伐利亚美食举办世界最大啤酒节。"
+    },
+    "image": "https://images.unsplash.com/photo-1438557068880-c5f474830377",
+    "keywords": ["germany", "beer", "autumn"]
+  },
+  {
+    "id": "day-of-dead",
+    "month": 11,
+    "country": "Mexico",
+    "flag": "🇲🇽",
+    "name": {
+      "en": "Day of the Dead",
+      "zh": "亡灵节"
+    },
+    "description": {
+      "en": "Altars, marigolds, and candlelit vigils welcome ancestors back home.",
+      "zh": "祭坛、万寿菊与烛光守夜迎接先祖归来。"
+    },
+    "image": "https://images.unsplash.com/photo-1504593811423-6dd665756598",
+    "keywords": ["ancestor", "flowers", "mexico"]
+  },
+  {
+    "id": "hogmanay",
+    "month": 12,
+    "country": "Scotland",
+    "flag": "🏴",
+    "name": {
+      "en": "Hogmanay",
+      "zh": "苏格兰跨年夜"
+    },
+    "description": {
+      "en": "Edinburgh lights up with torchlit processions, ceilidh dancing, and midnight fireworks.",
+      "zh": "爱丁堡以火炬游行、凯利舞与午夜烟火迎接新年。"
+    },
+    "image": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef",
+    "keywords": ["scotland", "fireworks", "new year"]
+  }
+]
