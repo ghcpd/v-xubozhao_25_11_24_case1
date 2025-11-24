@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "month": 1,
+    "name_en": "Harbin Ice and Snow Festival",
+    "name_zh": "哈尔滨冰雪节",
+    "country": "China",
+    "country_code": "CN",
+    "description_en": "One of the world's largest ice and snow festivals with massive sculptures and illuminated displays.",
+    "description_zh": "世界上最大的冰雪节之一，有大型雕塑和彩灯展。",
+    "image": "https://images.unsplash.com/photo-1543349684-8d7e0a601d87?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+    "id": 2,
+    "month": 2,
+    "name_en": "Carnival of Venice",
+    "name_zh": "威尼斯狂欢节",
+    "country": "Italy",
+    "country_code": "IT",
+    "description_en": "Famous for elaborate masks and historical costumes across the city canals.",
+    "description_zh": "以华丽面具和历史服饰闻名，遍布城市运河之间。",
+    "image": "https://images.unsplash.com/photo-1525511412006-2a9ee0f4b8b0?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+    "id": 3,
+    "month": 3,
+    "name_en": "Holi Festival",
+    "name_zh": "胡里节",
+    "country": "India",
+    "country_code": "IN",
+    "description_en": "Color-filled festival celebrating love, spring and new life with powder and water.",
+    "description_zh": "布满彩粉的节日，庆祝爱情、春天和新生活。",
+    "image": "https://images.unsplash.com/photo-1422433555807-2559a27433bd?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+    "id": 4,
+    "month": 7,
+    "name_en": "Running of the Bulls (San Fermín)",
+    "name_zh": "奔牛节（圣费尔明）",
+    "country": "Spain",
+    "country_code": "ES",
+    "description_en": "Traditional festival in Pamplona famous for bull runs and colorful celebrations.",
+    "description_zh": "潘普洛纳传统节日，以奔牛和五彩庆祝活动著称。",
+    "image": "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+    "id": 5,
+    "month": 11,
+    "name_en": "Dia de los Muertos",
+    "name_zh": "亡灵节",
+    "country": "Mexico",
+    "country_code": "MX",
+    "description_en": "A colorful and spiritual celebration honoring the deceased with altars, sugar skulls and parades.",
+    "description_zh": "缤纷而富有灵性的庆典，通过祭坛、糖骷髅和游行纪念逝者。",
+    "image": "https://images.unsplash.com/photo-1505765059690-3a77b9d5ca2e?auto=format&fit=crop&w=800&q=60"
+  },
+  {
+    "id": 6,
+    "month": 12,
+    "name_en": "Christmas Markets",
+    "name_zh": "圣诞集市",
+    "country": "Germany",
+    "country_code": "DE",
+    "description_en": "Cozy markets with mulled wine, crafts, and glowing lights in city squares.",
+    "description_zh": "温馨的集市，街头热红酒、手工艺品以及璀璨的灯光。",
+    "image": "https://images.unsplash.com/photo-1519514443401-2c1cac5dfd1b?auto=format&fit=crop&w=800&q=60"
+  }
+]

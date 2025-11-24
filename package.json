@@ -1,0 +1,11 @@
+{
+  "name": "festivals-calendar",
+  "version": "1.0.0",
+  "description": "Interactive festivals calendar (static site)",
+  "scripts": {
+    "start": "http-server -p 5000"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.0"
+  }
+}
