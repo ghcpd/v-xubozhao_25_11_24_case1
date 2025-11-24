@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "en": "Chinese New Year",
+      "zh": "春节"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "month": 1,
+    "description": {
+      "en": "The most important traditional festival in China, celebrating the beginning of a new lunar year with family reunions, fireworks, and red decorations.",
+      "zh": "中国最重要的传统节日，庆祝农历新年的到来，家人团聚，燃放烟花，装饰红色饰品。"
+    },
+    "image": "https://picsum.photos/400/300?random=1"
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "Carnival",
+      "zh": "狂欢节"
+    },
+    "country": {
+      "en": "Brazil",
+      "zh": "巴西"
+    },
+    "month": 2,
+    "description": {
+      "en": "A vibrant celebration featuring colorful parades, samba music, elaborate costumes, and street parties throughout Brazil, especially in Rio de Janeiro.",
+      "zh": "一个充满活力的庆祝活动，以多彩的游行、桑巴音乐、精美的服装和街头派对为特色，尤其是在里约热内卢。"
+    },
+    "image": "https://picsum.photos/400/300?random=2"
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "Holi",
+      "zh": "胡里节"
+    },
+    "country": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "month": 3,
+    "description": {
+      "en": "The festival of colors celebrating the arrival of spring, where people throw colorful powder and water at each other in joyful celebration.",
+      "zh": "庆祝春天到来的色彩节日，人们互相投掷彩色粉末和水，欢乐庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=3"
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "Songkran",
+      "zh": "宋干节"
+    },
+    "country": {
+      "en": "Thailand",
+      "zh": "泰国"
+    },
+    "month": 4,
+    "description": {
+      "en": "Thai New Year festival celebrated with nationwide water fights, traditional ceremonies, and family gatherings.",
+      "zh": "泰国新年节日，全国范围内进行泼水活动、传统仪式和家庭聚会。"
+    },
+    "image": "https://picsum.photos/400/300?random=4"
+  },
+  {
+    "id": 5,
+    "name": {
+      "en": "Cinco de Mayo",
+      "zh": "五月五日节"
+    },
+    "country": {
+      "en": "Mexico",
+      "zh": "墨西哥"
+    },
+    "month": 5,
+    "description": {
+      "en": "Commemorates the Mexican Army's victory over France, celebrated with parades, music, folk dancing, and traditional Mexican cuisine.",
+      "zh": "纪念墨西哥军队战胜法国，通过游行、音乐、民间舞蹈和传统墨西哥美食来庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=5"
+  },
+  {
+    "id": 6,
+    "name": {
+      "en": "Midsummer",
+      "zh": "仲夏节"
+    },
+    "country": {
+      "en": "Sweden",
+      "zh": "瑞典"
+    },
+    "month": 6,
+    "description": {
+      "en": "Celebrating the summer solstice with maypole dancing, flower crowns, traditional foods, and outdoor gatherings with family and friends.",
+      "zh": "庆祝夏至，人们跳五月柱舞、戴花冠、享用传统食物，与家人和朋友在户外聚会。"
+    },
+    "image": "https://picsum.photos/400/300?random=6"
+  },
+  {
+    "id": 7,
+    "name": {
+      "en": "Independence Day",
+      "zh": "独立日"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "month": 7,
+    "description": {
+      "en": "Celebrating American independence with fireworks, parades, barbecues, concerts, and patriotic displays across the nation.",
+      "zh": "通过烟花、游行、烧烤、音乐会和爱国展示来庆祝美国独立。"
+    },
+    "image": "https://picsum.photos/400/300?random=7"
+  },
+  {
+    "id": 8,
+    "name": {
+      "en": "Obon Festival",
+      "zh": "盂兰盆节"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "month": 8,
+    "description": {
+      "en": "A Buddhist festival honoring ancestors' spirits with traditional dances, lanterns, and visits to family graves.",
+      "zh": "一个佛教节日，通过传统舞蹈、灯笼和拜访祖先墓地来纪念祖先。"
+    },
+    "image": "https://picsum.photos/400/300?random=8"
+  },
+  {
+    "id": 9,
+    "name": {
+      "en": "Oktoberfest",
+      "zh": "啤酒节"
+    },
+    "country": {
+      "en": "Germany",
+      "zh": "德国"
+    },
+    "month": 9,
+    "description": {
+      "en": "The world's largest beer festival in Munich, featuring traditional Bavarian music, food, beer, and festivities.",
+      "zh": "世界上最大的啤酒节在慕尼黑举行，以传统巴伐利亚音乐、食物、啤酒和庆祝活动为特色。"
+    },
+    "image": "https://picsum.photos/400/300?random=9"
+  },
+  {
+    "id": 10,
+    "name": {
+      "en": "Diwali",
+      "zh": "排灯节"
+    },
+    "country": {
+      "en": "India",
+      "zh": "印度"
+    },
+    "month": 10,
+    "description": {
+      "en": "The Festival of Lights celebrating the victory of light over darkness, with oil lamps, fireworks, sweets, and family gatherings.",
+      "zh": "光明节庆祝光明战胜黑暗，点亮油灯、燃放烟花、品尝甜食、家庭聚会。"
+    },
+    "image": "https://picsum.photos/400/300?random=10"
+  },
+  {
+    "id": 11,
+    "name": {
+      "en": "Day of the Dead",
+      "zh": "亡灵节"
+    },
+    "country": {
+      "en": "Mexico",
+      "zh": "墨西哥"
+    },
+    "month": 11,
+    "description": {
+      "en": "A vibrant celebration honoring deceased loved ones with colorful altars, marigolds, sugar skulls, and traditional foods.",
+      "zh": "一个充满活力的庆祝活动，通过彩色祭坛、万寿菊、糖骷髅和传统食物来纪念已故亲人。"
+    },
+    "image": "https://picsum.photos/400/300?random=11"
+  },
+  {
+    "id": 12,
+    "name": {
+      "en": "Christmas",
+      "zh": "圣诞节"
+    },
+    "country": {
+      "en": "Global",
+      "zh": "全球"
+    },
+    "month": 12,
+    "description": {
+      "en": "A Christian holiday celebrating the birth of Jesus Christ, observed worldwide with gift-giving, decorations, family gatherings, and festive meals.",
+      "zh": "庆祝耶稣基督诞生的基督教节日，全球范围内通过赠送礼物、装饰、家庭聚会和节日大餐来庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=12"
+  },
+  {
+    "id": 13,
+    "name": {
+      "en": "Lantern Festival",
+      "zh": "元宵节"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "month": 2,
+    "description": {
+      "en": "Marks the end of Chinese New Year celebrations with beautiful lantern displays, riddles, and eating tangyuan (sweet rice balls).",
+      "zh": "标志着春节庆祝活动的结束，有美丽的灯笼展示、猜灯谜和吃汤圆。"
+    },
+    "image": "https://picsum.photos/400/300?random=13"
+  },
+  {
+    "id": 14,
+    "name": {
+      "en": "St. Patrick's Day",
+      "zh": "圣帕特里克节"
+    },
+    "country": {
+      "en": "Ireland",
+      "zh": "爱尔兰"
+    },
+    "month": 3,
+    "description": {
+      "en": "Celebrating Irish culture and heritage with parades, green attire, traditional music, and festivities worldwide.",
+      "zh": "通过游行、绿色服装、传统音乐和全球庆祝活动来庆祝爱尔兰文化和遗产。"
+    },
+    "image": "https://picsum.photos/400/300?random=14"
+  },
+  {
+    "id": 15,
+    "name": {
+      "en": "Cherry Blossom Festival",
+      "zh": "樱花节"
+    },
+    "country": {
+      "en": "Japan",
+      "zh": "日本"
+    },
+    "month": 4,
+    "description": {
+      "en": "Celebrating the blooming of cherry blossoms with hanami (flower viewing) parties, picnics under the trees, and cultural events.",
+      "zh": "庆祝樱花盛开，人们举行赏花派对、在树下野餐和文化活动。"
+    },
+    "image": "https://picsum.photos/400/300?random=15"
+  },
+  {
+    "id": 16,
+    "name": {
+      "en": "King's Day",
+      "zh": "国王节"
+    },
+    "country": {
+      "en": "Netherlands",
+      "zh": "荷兰"
+    },
+    "month": 4,
+    "description": {
+      "en": "A national holiday celebrating the Dutch monarch's birthday with orange-themed parties, street markets, and canal festivals.",
+      "zh": "庆祝荷兰君主生日的国定假日，有橙色主题派对、街头市场和运河节日。"
+    },
+    "image": "https://picsum.photos/400/300?random=16"
+  },
+  {
+    "id": 17,
+    "name": {
+      "en": "Dragon Boat Festival",
+      "zh": "端午节"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "month": 6,
+    "description": {
+      "en": "Commemorating poet Qu Yuan with dragon boat races, eating zongzi (rice dumplings), and wearing colorful silk threads.",
+      "zh": "纪念诗人屈原，举行龙舟比赛、吃粽子、佩戴彩色丝线。"
+    },
+    "image": "https://picsum.photos/400/300?random=17"
+  },
+  {
+    "id": 18,
+    "name": {
+      "en": "La Tomatina",
+      "zh": "番茄大战"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "month": 8,
+    "description": {
+      "en": "A massive tomato fight festival in Buñol, where participants throw overripe tomatoes at each other in fun and celebration.",
+      "zh": "在布尼奥尔举行的大型番茄大战节日，参与者互相投掷过熟的番茄，欢乐庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=18"
+  },
+  {
+    "id": 19,
+    "name": {
+      "en": "Mid-Autumn Festival",
+      "zh": "中秋节"
+    },
+    "country": {
+      "en": "China",
+      "zh": "中国"
+    },
+    "month": 9,
+    "description": {
+      "en": "Celebrating the harvest moon with mooncakes, lanterns, family reunions, and moon-gazing traditions.",
+      "zh": "庆祝中秋月圆，吃月饼、提灯笼、家庭团聚和赏月传统。"
+    },
+    "image": "https://picsum.photos/400/300?random=19"
+  },
+  {
+    "id": 20,
+    "name": {
+      "en": "Halloween",
+      "zh": "万圣节"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "month": 10,
+    "description": {
+      "en": "A spooky celebration with costumes, trick-or-treating, carved pumpkins, haunted houses, and Halloween parties.",
+      "zh": "一个怪异的庆祝活动，有化妆服装、不给糖就捣蛋、雕刻南瓜、鬼屋和万圣节派对。"
+    },
+    "image": "https://picsum.photos/400/300?random=20"
+  },
+  {
+    "id": 21,
+    "name": {
+      "en": "Thanksgiving",
+      "zh": "感恩节"
+    },
+    "country": {
+      "en": "United States",
+      "zh": "美国"
+    },
+    "month": 11,
+    "description": {
+      "en": "A harvest festival celebrating gratitude with family gatherings, turkey dinner, parades, and football games.",
+      "zh": "一个丰收节日，通过家庭聚会、火鸡晚餐、游行和足球比赛来庆祝感恩。"
+    },
+    "image": "https://picsum.photos/400/300?random=21"
+  },
+  {
+    "id": 22,
+    "name": {
+      "en": "Hanukah",
+      "zh": "光明节"
+    },
+    "country": {
+      "en": "Israel",
+      "zh": "以色列"
+    },
+    "month": 12,
+    "description": {
+      "en": "The Jewish Festival of Lights commemorating the rededication of the Temple, celebrated with menorah lighting, dreidel games, and traditional foods.",
+      "zh": "犹太光明节纪念圣殿重新奉献，通过点燃烛台、玩陀螺游戏和传统食物来庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=22"
+  },
+  {
+    "id": 23,
+    "name": {
+      "en": "Running of the Bulls",
+      "zh": "奔牛节"
+    },
+    "country": {
+      "en": "Spain",
+      "zh": "西班牙"
+    },
+    "month": 7,
+    "description": {
+      "en": "A traditional event in Pamplona where brave participants run in front of bulls through the city streets during the San Fermín festival.",
+      "zh": "在潘普洛纳举行的传统活动，勇敢的参与者在圣费尔明节期间在城市街道上在公牛前奔跑。"
+    },
+    "image": "https://picsum.photos/400/300?random=23"
+  },
+  {
+    "id": 24,
+    "name": {
+      "en": "Bastille Day",
+      "zh": "巴士底日"
+    },
+    "country": {
+      "en": "France",
+      "zh": "法国"
+    },
+    "month": 7,
+    "description": {
+      "en": "French National Day commemorating the storming of the Bastille, celebrated with military parades, fireworks, and parties throughout France.",
+      "zh": "法国国庆日纪念攻占巴士底狱，全法国通过军事游行、烟花和派对来庆祝。"
+    },
+    "image": "https://picsum.photos/400/300?random=24"
+  }
+]
