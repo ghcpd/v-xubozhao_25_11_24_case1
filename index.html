@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Festivals Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🌍 Festivals Calendar</div>
+
+    <div class="controls">
+      <select id="monthSelect" aria-label="Select month"></select>
+      <select id="countrySelect" aria-label="Filter by country"><option value="">All countries</option></select>
+      <input id="searchInput" placeholder="Search festivals..." aria-label="Search festivals" />
+      <div class="toggles" role="group" aria-label="Language and theme toggles">
+        <button id="langToggle" class="btn">中文</button>
+        <button id="themeToggle" class="btn">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="calendar">
+    <div id="monthsContainer"></div>
+  </main>
+
+  <div id="detailPanel" class="detail-panel" aria-hidden="true">
+    <button id="detailClose" class="close" aria-label="Close detail">✕</button>
+    <div id="detailContent" class="detail-content"></div>
+  </div>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
