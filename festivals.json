@@ -1,0 +1,13 @@
+[
+  {"month":1,"name":{"en":"Harbin Ice Festival","zh":"哈爾濱冰雪節"},"country":"China","description":{"en":"Spectacular ice and snow sculptures in Harbin.","zh":"哈爾濱盛大的冰雪雕塑展。"},"image":"","keywords":"ice snow"},
+  {"month":2,"name":{"en":"Carnival of Venice","zh":"威尼斯狂歡節"},"country":"Italy","description":{"en":"Famous mask parades and elaborate costumes.","zh":"著名的面具遊行與華麗服裝。"},"image":"","keywords":"masks carnival"},
+  {"month":3,"name":{"en":"Holi Festival","zh":"胡里節"},"country":"India","description":{"en":"Festival of colors celebrated with colored powders.","zh":"以彩粉慶祝的色彩節。"},"image":"","keywords":"colors spring"},
+  {"month":4,"name":{"en":"Cherry Blossom Festival","zh":"櫻花祭"},"country":"Japan","description":{"en":"Hanami picnics under blooming cherry trees.","zh":"在綻放的櫻花樹下賞花野餐。"},"image":"","keywords":"sakura flowers"},
+  {"month":5,"name":{"en":"Cinco de Mayo","zh":"五月五日節"},"country":"Mexico","description":{"en":"Celebrations of Mexican heritage with music and food.","zh":"以音樂與美食慶祝墨西哥文化。"},"image":"","keywords":"music food parade"},
+  {"month":6,"name":{"en":"Dragon Boat Festival","zh":"端午節"},"country":"China","description":{"en":"Racing dragon boats and eating zongzi.","zh":"龍舟競渡與食用粽子。"},"image":"","keywords":"boats zongzi"},
+  {"month":7,"name":{"en":"Running of the Bulls","zh":"奔牛節"},"country":"Spain","description":{"en":"Running through Pamplona's streets with bulls.","zh":"在潘普洛納街頭與公牛奔馳的活動。"},"image":"","keywords":"bulls run"},
+  {"month":8,"name":{"en":"La Tomatina","zh":"番茄大戰"},"country":"Spain","description":{"en":"The world's biggest tomato fight in Buñol.","zh":"布尼奧爾舉辦的世界最大番茄大戰。"},"image":"","keywords":"tomatoes party"},
+  {"month":10,"name":{"en":"Diwali","zh":"排燈節"},"country":"India","description":{"en":"Festival of lights celebrated with lamps and fireworks.","zh":"以燈飾與煙火慶祝的光明節。"},"image":"","keywords":"lights fireworks"},
+  {"month":11,"name":{"en":"Day of the Dead","zh":"亡靈節"},"country":"Mexico","description":{"en":"Colorful celebration to honor ancestors.","zh":"色彩斑斕的祭祖慶典。"},"image":"","keywords":"ancestors altar"},
+  {"month":12,"name":{"en":"Christmas Markets","zh":"聖誕市集"},"country":"Germany","description":{"en":"Warm mulled wine and handcrafted gifts.","zh":"熱紅酒與手工禮物。"},"image":"","keywords":"markets christmas"}
+]
