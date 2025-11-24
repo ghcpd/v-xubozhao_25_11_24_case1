@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cny",
+    "name_en": "Chinese New Year",
+    "name_zh": "春节",
+    "month": 2,
+    "country": { "name": "China", "iso": "cn" },
+    "description": "Marks the beginning of the Lunar New Year — fireworks, family reunions, lion dances and red envelopes.",
+    "image": "https://images.unsplash.com/photo-1519148246708-7fdfb72c6b5b?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=7c1fb1a5f1f3a25a2d1d1aa4b2f2b8f0",
+    "tags": ["lunar","family","parade"]
+  },
+  {
+    "id": "rio",
+    "name_en": "Rio Carnival",
+    "name_zh": "里约嘉年华",
+    "month": 2,
+    "country": { "name": "Brazil", "iso": "br" },
+    "description": "A lavish street party and samba parades — one of the biggest festivals in the world.",
+    "image": "https://images.unsplash.com/photo-1519121788468-4f982c9a6a6b?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=c1d8c7a2bc9f0b6c4f6b41d9c54b1a5a",
+    "tags": ["music","parade","dance"]
+  },
+  {
+    "id": "holi",
+    "name_en": "Holi",
+    "name_zh": "胡里节",
+    "month": 3,
+    "country": { "name": "India", "iso": "in" },
+    "description": "The festival of colours — people throw coloured powders and celebrate the victory of good over evil.",
+    "image": "https://images.unsplash.com/photo-1501901609772-3f8d3b6ffd3f?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=fe3292a5a9b2d1e2e6c3d3b2b4f5c6a1",
+    "tags": ["colour","spring","religion"]
+  },
+  {
+    "id": "midsummer",
+    "name_en": "Midsummer (Sweden)",
+    "name_zh": "仲夏节",
+    "month": 6,
+    "country": { "name": "Sweden", "iso": "se" },
+    "description": "A celebration of the longest day — maypoles, flowers and lakeside parties.",
+    "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=fd3c6b5d3e5f7a8b2c3d4e6f7a8b9c01",
+    "tags": ["summer","dance","tradition"]
+  },
+  {
+    "id": "flower",
+    "name_en": "Cherry Blossom Festival",
+    "name_zh": "赏樱节",
+    "month": 4,
+    "country": { "name": "Japan", "iso": "jp" },
+    "description": "Springtime hanami parties under blooming cherry trees — picnics, music, and lanterns.",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=ac1c8b9d7799a2b3c4e5f6a7b8c9d012",
+    "tags": ["spring","flowers","picnic"]
+  },
+  {
+    "id": "tomatina",
+    "name_en": "La Tomatina",
+    "name_zh": "番茄大战",
+    "month": 8,
+    "country": { "name": "Spain", "iso": "es" },
+    "description": "A giant tomato fight — a messy, joyful street festival in Buñol.",
+    "image": "https://images.unsplash.com/photo-1558980394-0c46f9f9a520?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=bd3827b932f0f9a6f0b1d9e8c6e5a4d5",
+    "tags": ["food","play","summer"]
+  },
+  {
+    "id": "oktober",
+    "name_en": "Oktoberfest",
+    "name_zh": "慕尼黑啤酒节",
+    "month": 10,
+    "country": { "name": "Germany", "iso": "de" },
+    "description": "World’s largest beer festival — tents, brass bands and Bavarian food.",
+    "image": "https://images.unsplash.com/photo-1543832924-9d9d42d8c6f7?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=4811f0c2b1e4a6f7c9d8e0f1a2b3c4d5",
+    "tags": ["beer","food","celebration"]
+  },
+  {
+    "id": "diwali",
+    "name_en": "Diwali",
+    "name_zh": "排灯节",
+    "month": 11,
+    "country": { "name": "India", "iso": "in" },
+    "description": "Festival of Lights — diyas, fireworks, sweets and family gatherings.",
+    "image": "https://images.unsplash.com/photo-1523895665936-8f8f3242d58f?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=de1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b",
+    "tags": ["lights","family","autumn"]
+  },
+  {
+    "id": "dayofdead",
+    "name_en": "Day of the Dead",
+    "name_zh": "亡灵节",
+    "month": 11,
+    "country": { "name": "Mexico", "iso": "mx" },
+    "description": "A colourful time to remember and celebrate ancestors with altars, flowers and sugar skulls.",
+    "image": "https://images.unsplash.com/photo-1543872084-c7bd3822856a?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e",
+    "tags": ["ritual","remembrance","autumn"]
+  },
+  {
+    "id": "stpat",
+    "name_en": "St. Patrick's Day",
+    "name_zh": "圣帕特里克节",
+    "month": 3,
+    "country": { "name": "Ireland", "iso": "ie" },
+    "description": "A celebration of Irish culture — parades, green everywhere, music and dancing.",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=c4d6e8f3a1b3c5d6e7f8a9b0c1d2e3f4",
+    "tags": ["parade","music","culture"]
+  },
+  {
+    "id": "lantern",
+    "name_en": "Lantern Festival",
+    "name_zh": "元宵节",
+    "month": 1,
+    "country": { "name": "China", "iso": "cn" },
+    "description": "Marks the end of Spring Festival — lantern displays, riddles and lantern parades.",
+    "image": "https://images.unsplash.com/photo-1514074386244-8b067c7a1c3a?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=8a987bd5c1e4f2a9b7c3d1e8f6a4b2c0",
+    "tags": ["lantern","night","tradition"]
+  },
+  {
+    "id": "songkran",
+    "name_en": "Songkran (Thai New Year)",
+    "name_zh": "宋干节",
+    "month": 4,
+    "country": { "name": "Thailand", "iso": "th" },
+    "description": "Water festival to welcome the Thai New Year — city-wide friendly water fights.",
+    "image": "https://images.unsplash.com/photo-1505083632823-0a819e02617b?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=9b8a7c6d5e4f3a2b1c0d9e8f7a6b5c4d",
+    "tags": ["water","new-year","spring"]
+  }
+]

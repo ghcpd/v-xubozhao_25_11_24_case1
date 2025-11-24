@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Festivals by Month — Explore World Festivals</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div class="brand">
+          <h1 id="title">Festivals by Month</h1>
+          <p id="subtitle">Explore world festivals visually — switch languages, filter by country & month.</p>
+        </div>
+
+        <div class="controls" role="region" aria-label="controls">
+          <div class="control group">
+            <label for="monthSelect" data-i18n="label_month">Month</label>
+            <select id="monthSelect"></select>
+          </div>
+
+          <div class="control group">
+            <label for="countrySelect" data-i18n="label_country">Country</label>
+            <select id="countrySelect"><option value="">All countries</option></select>
+          </div>
+
+          <div class="control search">
+            <label for="searchInput" class="sr-only">Search</label>
+            <input id="searchInput" type="search" placeholder="Search festivals..." />
+          </div>
+
+          <div class="control toggles">
+            <button id="langToggle" class="btn">中文</button>
+            <button id="themeToggle" class="btn">🌙</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="calendar" id="calendar" role="main">
+        <!-- Months will be injected here by script.js -->
+      </main>
+
+      <!-- Sliding detail panel -->
+      <aside id="detailPanel" class="detail-panel" aria-hidden="true">
+        <button id="closeDetail" class="close">✕</button>
+        <div class="detail-image" id="detailImage"></div>
+        <div class="detail-content">
+          <h2 id="detailName"></h2>
+          <p id="detailLocation" class="muted"></p>
+          <div id="detailTags" class="tags"></div>
+          <p id="detailDescription"></p>
+        </div>
+      </aside>
+
+      <div id="overlay" class="overlay hidden"></div>
+
+      <footer class="app-footer">
+        <small id="credits">Built for a demo — Festival dataset loaded from <code>festivals.json</code>.</small>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
