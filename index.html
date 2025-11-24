@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>World Festivals Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="branding">Festivals Calendar</div>
+    <div class="controls">
+      <input id="search" placeholder="Search festivals..." />
+      <select id="countryFilter"><option value="">All Countries</option></select>
+      <select id="monthFilter"></select>
+      <button id="langToggle">中文</button>
+      <button id="themeToggle">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="months" class="months-grid"></section>
+  </main>
+
+  <div id="detailPanel" class="panel hidden" role="dialog" aria-hidden="true">
+    <button id="closePanel" class="close">✕</button>
+    <div class="panel-inner">
+      <img id="detailImage" src="" alt="festival image"/>
+      <h2 id="detailName"></h2>
+      <h3 id="detailCountry"></h3>
+      <p id="detailDesc"></p>
+    </div>
+  </div>
+
+  <template id="monthTemplate">
+    <div class="month">
+      <h2 class="month-title"></h2>
+      <div class="cards"></div>
+    </div>
+  </template>
+
+  <template id="cardTemplate">
+    <div class="card" tabindex="0">
+      <img class="card-img" />
+      <div class="card-name"></div>
+      <div class="tooltip"></div>
+    </div>
+  </template>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
